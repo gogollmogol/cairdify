@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f9fafb; /* Дуже світло-сірий колір фону (gray-50) */
+  --foreground: #1f2937; /* Темно-сірий колір тексту (gray-800) */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Ми прибрали блок @media (prefers-color-scheme: dark), щоб сайт завжди був світлим */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
